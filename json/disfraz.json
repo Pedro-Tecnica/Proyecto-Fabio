@@ -1,0 +1,11 @@
+[
+    {
+    "codigoDisfraz":"",
+    "nombreDisfraz":"",
+    "numPiezas":"",
+    "categoria":{
+        "codigoCategoria":"",
+        "descripcion":""
+    }
+}   
+]
