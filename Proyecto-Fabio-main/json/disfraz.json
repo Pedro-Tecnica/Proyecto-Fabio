@@ -1,0 +1,11 @@
+[
+    {
+    "codigoDisfraz":"8912",
+    "nombreDisfraz":"Disfraz de Pepe el mago",
+    "numPiezas":"5",
+    "categoria":{
+        "codigoCategoria":"4",
+        "descripcion":"Un mago llamado pepe"
+    }
+}   
+]

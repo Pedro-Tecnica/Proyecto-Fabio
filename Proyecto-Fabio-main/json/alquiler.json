@@ -1,0 +1,12 @@
+[
+    {
+    "numeroDeAlquiler":"812437981",
+    "fechaDeSolicitud":"2023-10-01",
+    "fechaDeSalida":"2023-10-02",
+    "fechaDeDevolucion":"2023-10-03",
+    "codigoDelCliente":"184261",
+    "codigoDeEmpleado":"9468345",
+    "codigoDeDisfraz":"8912",
+    "cantidad":"1",
+    "totalDeAlquiler":"50000"
+}]
