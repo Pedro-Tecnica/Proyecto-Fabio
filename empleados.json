@@ -1,0 +1,17 @@
+[
+    {
+    "codigoDeEmpleado":"01",
+    "nombre":"Pablo",
+    "apellido":"Lopez",
+    "direccion":"Av. Mitre 5009",
+    "telefono":"11 8943-0545"
+},
+
+{
+    "codigoDeEmpleado":"02",
+    "nombre":"Javier",
+    "apellido":"Altamirano",
+    "direccion":"Beltran 291",
+    "telefono":"11 9023-6781"
+}
+]

@@ -1,0 +1,10 @@
+[
+    {
+    "codigoCliente":"184261",
+    "dni":"12345678",
+    "nombres":"Mateo",
+    "apellidos":"Perez",
+    "direccion":"Calle 13",
+    "telefono":"987654321"
+}
+]

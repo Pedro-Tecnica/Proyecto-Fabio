@@ -1,0 +1,26 @@
+[
+    {
+    "img":"OIP.webp",
+    "codigoDisfraz":"01",
+    "nombreDisfraz":"Mago",
+    "numPiezas":"5",
+    "categoria":{
+        "codigoCategoria":"1",
+        "descripcion":"Un Traje de Mago color Negro"
+        
+
+    }
+},   
+
+    {
+    "img":"Spiderman.webp",
+    "codigoDisfraz":"02",
+    "nombreDisfraz":"Spider-Man",
+    "numPiezas":"2",
+    "categoria":{
+        "codigoCategoria":"2",
+        "descripcion":"Traje del Hombre araña rojo y azul"
+        
+    }
+}   
+]
