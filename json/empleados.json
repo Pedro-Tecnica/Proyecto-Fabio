@@ -1,0 +1,37 @@
+[
+    {
+        "codigoDeEmpleado": "01",
+        "nombre": "Pablo",
+        "apellido": "Lopez",
+        "direccion": "Av. Mitre 5009",
+        "telefono": "11 8943-0545"
+    },
+    {
+        "codigoDeEmpleado": "02",
+        "nombre": "Javier",
+        "apellido": "Altamirano",
+        "direccion": "Beltran 291",
+        "telefono": "11 9023-6781"
+    },
+    {
+        "codigoDeEmpleado": "03",
+        "nombre": "María",
+        "apellido": "González",
+        "direccion": "Calle Falsa 123",
+        "telefono": "11 4567-8901"
+    },
+    {
+        "codigoDeEmpleado": "04",
+        "nombre": "Carlos",
+        "apellido": "Ramírez",
+        "direccion": "Av. Libertador 4567",
+        "telefono": "11 2345-6789"
+    },
+    {
+        "codigoDeEmpleado": "05",
+        "nombre": "Lucía",
+        "apellido": "Martínez",
+        "direccion": "San Martín 890",
+        "telefono": "11 8765-4321"
+    }
+]

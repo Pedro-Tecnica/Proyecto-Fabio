@@ -1,0 +1,42 @@
+[
+    {
+        "codigoCliente": "184261",
+        "dni": "12345678",
+        "nombres": "Mateo",
+        "apellidos": "Perez",
+        "direccion": "Calle 13",
+        "telefono": "987654321"
+    },
+    {
+        "codigoCliente": "184262",
+        "dni": "23456789",
+        "nombres": "Valentina",
+        "apellidos": "Gomez",
+        "direccion": "Av. Siempre Viva 742",
+        "telefono": "987654322"
+    },
+    {
+        "codigoCliente": "184263",
+        "dni": "34567890",
+        "nombres": "Santiago",
+        "apellidos": "Rodríguez",
+        "direccion": "Calle Luna 45",
+        "telefono": "987654323"
+    },
+    {
+        "codigoCliente": "184264",
+        "dni": "45678901",
+        "nombres": "Isabella",
+        "apellidos": "Fernández",
+        "direccion": "Av. del Sol 1230",
+        "telefono": "987654324"
+    },
+    {
+        "codigoCliente": "184265",
+        "dni": "56789012",
+        "nombres": "Lucas",
+        "apellidos": "López",
+        "direccion": "Calle Estrella 89",
+        "telefono": "987654325"
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "img": "OIP.webp",
+        "codigoDisfraz": "01",
+        "nombreDisfraz": "Mago",
+        "numPiezas": "5",
+        "categoria": {
+            "codigoCategoria": "1",
+            "descripcion": "Traje de Mago color Negro"
+        }
+    },
+    {
+        "img": "Spiderman.webp",
+        "codigoDisfraz": "02",
+        "nombreDisfraz": "Spider-Man",
+        "numPiezas": "2",
+        "categoria": {
+            "codigoCategoria": "2",
+            "descripcion": "Traje del Hombre Araña rojo y azul"
+        }
+    },
+    {
+        "img": "vampiro.webp",
+        "codigoDisfraz": "03",
+        "nombreDisfraz": "Vampiro",
+        "numPiezas": "4",
+        "categoria": {
+            "codigoCategoria": "1",
+            "descripcion": "Traje de Vampiro con capa"
+        }
+    },
+    {
+        "img": "pirata.webp",
+        "codigoDisfraz": "04",
+        "nombreDisfraz": "Pirata",
+        "numPiezas": "6",
+        "categoria": {
+            "codigoCategoria": "3",
+            "descripcion": "Disfraz de Pirata con parche y espada"
+        }
+    },
+    {
+        "img": "payaso.webp",
+        "codigoDisfraz": "05",
+        "nombreDisfraz": "Payaso",
+        "numPiezas": "7",
+        "categoria": {
+            "codigoCategoria": "4",
+            "descripcion": "Payaso colorido con peluca y nariz roja"
+        }
+    },
+    {
+        "img": "princesa.webp",
+        "codigoDisfraz": "06",
+        "nombreDisfraz": "Princesa",
+        "numPiezas": "3",
+        "categoria": {
+            "codigoCategoria": "5",
+            "descripcion": "Vestido de Princesa con corona y joyas"
+        }
+    }
+]
