@@ -1,68 +1,90 @@
 [
-    {
-        "numeroDeAlquiler": "812437981",
-        "fechaDeSolicitud": "2023-10-01",
-        "fechaDeSalida": "2023-10-02",
-        "fechaDeDevolucion": "2023-10-03",
-        "codigoDelCliente": "184261",
-        "codigoDeEmpleado": "01",
+  {
+    "numeroDeAlquiler": "812437981",
+    "fechaDeSolicitud": "2023-10-01",
+    "fechaDeSalida": "2023-10-02",
+    "fechaDeDevolucion": "2023-10-03",
+    "codigoDelCliente": "184261",
+    "codigoDeEmpleado": "01",
+    "totalDeAlquiler": "50000",
+    "detalles": 
+      {
         "codigoDeDisfraz": "01",
-        "cantidad": "1",
-        "totalDeAlquiler": "50000"
-    },
-    {
-        "numeroDeAlquiler": "812437982",
-        "fechaDeSolicitud": "2023-10-05",
-        "fechaDeSalida": "2023-10-06",
-        "fechaDeDevolucion": "2023-10-08",
-        "codigoDelCliente": "184262",
-        "codigoDeEmpleado": "02",
+        "cantidad": "1"
+      }
+    
+  },
+  {
+    "numeroDeAlquiler": "812437982",
+    "fechaDeSolicitud": "2023-10-05",
+    "fechaDeSalida": "2023-10-06",
+    "fechaDeDevolucion": "2023-10-08",
+    "codigoDelCliente": "184262",
+    "codigoDeEmpleado": "02",
+    "totalDeAlquiler": "50000",
+    "detalles": 
+      {
         "codigoDeDisfraz": "02",
-        "cantidad": "2",
-        "totalDeAlquiler": "75000"
-    },
-    {
-        "numeroDeAlquiler": "812437983",
-        "fechaDeSolicitud": "2023-10-10",
-        "fechaDeSalida": "2023-10-12",
-        "fechaDeDevolucion": "2023-10-15",
-        "codigoDelCliente": "184263",
-        "codigoDeEmpleado": "03",
+        "cantidad": "1"
+      }
+    
+  },
+  {
+    "numeroDeAlquiler": "812437983",
+    "fechaDeSolicitud": "2023-10-10",
+    "fechaDeSalida": "2023-10-12",
+    "fechaDeDevolucion": "2023-10-15",
+    "codigoDelCliente": "184263",
+    "codigoDeEmpleado": "03",
+    "totalDeAlquiler": "50000",
+    "detalles": 
+      {
         "codigoDeDisfraz": "03",
-        "cantidad": "1",
-        "totalDeAlquiler": "40000"
-    },
-    {
-        "numeroDeAlquiler": "812437984",
-        "fechaDeSolicitud": "2023-10-15",
-        "fechaDeSalida": "2023-10-16",
-        "fechaDeDevolucion": "2023-10-17",
-        "codigoDelCliente": "184264",
-        "codigoDeEmpleado": "01",
+        "cantidad": "1"
+      }
+    
+  },
+  {
+    "numeroDeAlquiler": "812437984",
+    "fechaDeSolicitud": "2023-10-15",
+    "fechaDeSalida": "2023-10-16",
+    "fechaDeDevolucion": "2023-10-17",
+    "codigoDelCliente": "184264",
+    "codigoDeEmpleado": "01",
+    "totalDeAlquiler": "50000",
+    "detalles": 
+      {
         "codigoDeDisfraz": "04",
-        "cantidad": "3",
-        "totalDeAlquiler": "120000"
-    },
-    {
-        "numeroDeAlquiler": "812437985",
-        "fechaDeSolicitud": "2023-10-20",
-        "fechaDeSalida": "2023-10-22",
-        "fechaDeDevolucion": "2023-10-25",
-        "codigoDelCliente": "184265",
-        "codigoDeEmpleado": "04",
+        "cantidad": "1"
+      }
+    
+  },
+  {
+    "numeroDeAlquiler": "812437985",
+    "fechaDeSolicitud": "2023-10-20",
+    "fechaDeSalida": "2023-10-22",
+    "fechaDeDevolucion": "2023-10-25",
+    "codigoDelCliente": "184265",
+    "codigoDeEmpleado": "04",
+    "totalDeAlquiler": "50000",
+    "detalles": 
+      {
         "codigoDeDisfraz": "05",
-        "cantidad": "1",
-        "totalDeAlquiler": "60000"
-    },
-    {
-        "numeroDeAlquiler": "812437986",
-        "fechaDeSolicitud": "2023-10-25",
-        "fechaDeSalida": "2023-10-27",
-        "fechaDeDevolucion": "2023-10-30",
-        "codigoDelCliente": "184261",
-        "codigoDeEmpleado": "05",
+        "cantidad": "1"
+      }
+    
+  },
+  {
+    "numeroDeAlquiler": "812437986",
+    "fechaDeSolicitud": "2023-10-25",
+    "fechaDeSalida": "2023-10-27",
+    "fechaDeDevolucion": "2023-10-30",
+    "codigoDelCliente": "184261",
+    "codigoDeEmpleado": "05",
+    "totalDeAlquiler": "50000",
+    "detalles":{
         "codigoDeDisfraz": "06",
-        "cantidad": "2",
-        "totalDeAlquiler": "90000"
-    }
+        "cantidad": "1"
+      }
+  }
 ]

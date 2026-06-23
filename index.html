@@ -13,9 +13,10 @@
         <button id="mostrarEmpleados">NUESTROS EMPLEADOS</button>
         <button id="mostrarClientes">CLIENTES</button>
         <button id="mostrarDisfraz">DISFRACES</button>
-        <button id="mostrarAlquiler">ALQUILERES</button>
+        <button id="mostrarAlquiler">ALQUILERES</button>      
     </div>
-        <div id="contenedor">
+
+        <div id="inicio">
             <div class="pres">
                 <h2>Bienvenidos</h2>
                 <div class="contex">
@@ -26,7 +27,57 @@
                     </p>    
                 </div>
             </div>
-
+        <div id="contenedor"></div>
+        <div id="formulario">
+            <h3>Formulario de Alquiler</h3>
+            <div class="form-grid">
+        <label>Nombre:</label>
+        <input type="text" placeholder="Nombre" id="txtnomb">
+        <label >Apellido:</label>
+        <input type="text" placeholder="Apellido" id="txtmat">
+        <label>DNI:</label>
+        <input type="text" placeholder="DNI" id="txtdni">
+        <label>Dirección:</label>
+        <input type="text" placeholder="Dirección" id="txtDir">
+        <label>Telefono:</label>
+        <input type="text" placeholder="Telefono" id="txttel">
+        <label>Disfraz:</label>
+        <select id="txtdisfraz">
+             <option value="">Seleccione un disfraz</option>
+             <option value="Pirata">Pirata</option>
+             <option value="Payaso">Payaso</option>
+             <option value="Princesa">Princesa</option>
+             <option value="Vampiro">Vampiro</option>
+             <option value="Mago">Mago</option>
+             <option value="Spider-Man">Spider-Man</option>
+        </select>
+        <label>Fecha de Alquiler:</label>
+        <select id="txtfecha">
+            <option value="">Seleccione una fecha</option>
+            <option value="2026-10-01">1 de Octubre de 2026</option>
+            <option value="2026-10-15">15 de Octubre de 2026</option>
+            <option value="2026-11-01">1 de Noviembre de 2026</option>
+            <option value="2026-11-15">15 de Noviembre de 2026</option>
+        </select>
+        <label>fecha de salida:</label>
+        <select id="txtfechasalida">
+            <option value="">Seleccione una fecha</option>
+            <option value="2026-10-02">2 de Octubre de 2026</option>
+            <option value="2026-10-16">16 de Octubre de 2026</option>
+            <option value="2026-11-02">2 de Noviembre de 2026</option>
+            <option value="2026-11-16">16 de Noviembre de 2026</option>
+        </select>
+        <label>Cantidad:</label>
+        <input type="number" placeholder="Cantidad" id="txtcantidad">
+         <div class="form-buttons">
+        <button id="btnAlquilar">Agregar alquiler pendiente</button>
+        <button id="btnMostrar">Mostrar alquileres pendientes</button>
+        </div>
+    </div>
+    </div>
+</div>  
+<h3>Alquileres Pendientes</h3>
+    <div id="alquileresPendientes"></div>
 <script src="java/javatodo.js"></script>
         </div>
 

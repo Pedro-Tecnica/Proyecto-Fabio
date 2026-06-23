@@ -3,7 +3,7 @@
         "img": "OIP.webp",
         "codigoDisfraz": "01",
         "nombreDisfraz": "Mago",
-        "numPiezas": "5",
+        "numPiezas": "1",
         "categoria": {
             "codigoCategoria": "1",
             "descripcion": "Traje de Mago color Negro"
@@ -25,7 +25,7 @@
         "nombreDisfraz": "Vampiro",
         "numPiezas": "4",
         "categoria": {
-            "codigoCategoria": "1",
+            "codigoCategoria": "3",
             "descripcion": "Traje de Vampiro con capa"
         }
     },
@@ -35,7 +35,7 @@
         "nombreDisfraz": "Pirata",
         "numPiezas": "6",
         "categoria": {
-            "codigoCategoria": "3",
+            "codigoCategoria": "4",
             "descripcion": "Disfraz de Pirata con parche y espada"
         }
     },
@@ -45,7 +45,7 @@
         "nombreDisfraz": "Payaso",
         "numPiezas": "7",
         "categoria": {
-            "codigoCategoria": "4",
+            "codigoCategoria": "5",
             "descripcion": "Payaso colorido con peluca y nariz roja"
         }
     },
@@ -55,7 +55,7 @@
         "nombreDisfraz": "Princesa",
         "numPiezas": "3",
         "categoria": {
-            "codigoCategoria": "5",
+            "codigoCategoria": "6",
             "descripcion": "Vestido de Princesa con corona y joyas"
         }
     }
